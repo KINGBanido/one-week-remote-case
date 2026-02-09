@@ -1,0 +1,22 @@
+# One-Week Remote Case  
+> Tiny app that solves my own problem: track daily links and turn them into a readable digest.
+
+## Stack  
+- Next.js (React)  
+- Prisma + SQLite  
+- Tailwind CSS  
+- Deployed on Vercel (zero cost)
+
+## Demo  
+Live: https://links-digest.vercel.app  
+GIF: ./docs/demo.gif
+
+## What I learned  
+- Server-side rendering with Next  
+- CRUD in 48 lines of Prisma schema  
+- CI/CD via GitHub Actions (push → Vercel)
+
+## How to run locally  
+git clone <repo>  
+npm i  
+npm run dev
